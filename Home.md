@@ -6,5 +6,4 @@ Award-Winning SQL Server Maintenance Solution for running backups, integrity che
 
 The SQL Server Maintenance Solution is free.
 
-Ola Hallengren
-https://ola.hallengren.com
+Ola Hallengren<br>https://ola.hallengren.com
